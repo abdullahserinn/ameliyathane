@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Hesap Makinesi</title>
+</head>
+<body>
+    <script>
+        var sayi1, sayi2, islem;
+        sayi1 = Number(prompt("Birinci sayiyi giriniz: ")); // Kullanıcıdan sayı al
+        sayi2 = Number(prompt("Ikinci sayiyi giriniz: ")); 
+        document.write("1-4 islemlerden birini seciniz: <br>"); // Kullanıcıya işlem seçtir
+        document.write("1-Toplama <br>"); // İşlemleri yazdır
+        document.write("2-Çıkarma <br>"); 
+        document.write("3-Çarpma <br>");
+        document.write("4-Bölme <br>");
+        islem = Number(prompt("Islemi seciniz: ")); // Kullanıcıdan işlem seçimini al
+        // İşlem seçimine göre sonucu yazdır
+        if(islem == 1){
+            document.write("Toplam: " + (sayi1 + sayi2)); // Toplama işlemi
+        }
+        else if(islem == 2){
+            document.write("Fark: " + (sayi1 - sayi2)); // Çıkarma işlemi
+        }
+        else if(islem == 3){
+            document.write("Çarpım: " + (sayi1 * sayi2)); // Çarpma işlemi
+        }
+        else if(islem == 4){
+            if(sayi2 == 0){
+                document.write("Bir sayı sıfıra bölünemez."); // Bölme işlemi sıfıra bölünemez
+            }
+            else{
+                document.write("Bölüm: " + (sayi1 / sayi2)); // Bölme işlemi
+            }
+        }
+        else{
+            document.write("Hatalı işlem seçtiniz."); button // Hatalı işlem seçimi
+        }
+    </script>
+</body>
+</html>
